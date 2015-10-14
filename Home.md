@@ -1,9 +1,9 @@
 Inhaltsverzeichnis:
 
-Konstanten
+[Konstanten](Konstanten)
 
-Statische Variablen
+[Statische Variablen](Statische Variablen)
 
-Funktionsübersicht
+[Funktionsübersicht](Funktionen)
 
 
