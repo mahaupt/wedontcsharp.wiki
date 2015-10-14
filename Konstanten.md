@@ -1,15 +1,15 @@
 Übersicht über die Konstanten
 
-*[constSafeBorder](constSafeBorder)
+* [constSafeBorder](constSafeBorder)
 
-*[constGridRadius](constGridRadius)
+* [constGridRadius](constGridRadius)
 
-*[constNavSecurity](constNavSecurity)
+* [constNavSecurity](constNavSecurity)
 
-*[constWayPointReachedRadius](constWayPointReachedRadius)
+* [constWayPointReachedRadius](constWayPointReachedRadius)
 
-*[constMineProxPenality](constMineProxPenality)
+* [constMineProxPenality](constMineProxPenality)
 
-*[constCornerBreaking](constCornerBreaking)
+* [constCornerBreaking](constCornerBreaking)
 
-*[constCompetitionModeThreshold](constCompetitionModeThreshold)
+* [constCompetitionModeThreshold](constCompetitionModeThreshold)
