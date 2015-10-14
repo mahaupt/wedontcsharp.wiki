@@ -1,4 +1,4 @@
-Ein Node ist ein Punkt auf dem Spielfeld mit einem gewissen Radius. Sie werden im NodeGrid in einem Raster über das Spielfeld angeordnet. Nodes speichern folgende Information:
+Ein Node ist ein Punkt auf dem Spielfeld mit einem gewissen Radius. Sie werden im [NodeGrid](NodeGrid) in einem Raster über das Spielfeld angeordnet. Nodes speichern folgende Information:
 node.worldPos - Weltkoordinaten der Node
 node.gridPos - Gridkoordinate der Node
 node.isWalkable - Node kann befahren werden: TRUE, ansonsten: FALSE
