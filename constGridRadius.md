@@ -1,0 +1,1 @@
+constGridRadius ist eine Konstante, die angibt, wie groß der Radius einer Node sein soll.
