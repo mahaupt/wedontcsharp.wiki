@@ -1,0 +1,1 @@
+constMineProxPenality ist eine Konstante, die angibt wie schlimm es für eine Node ist, nahe an einer Mine zu liegen. Ist der Wert groß, so vermeidet der Pfadfinder enge Kurven um Minen.
