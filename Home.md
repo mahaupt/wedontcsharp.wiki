@@ -1,1 +1,9 @@
-Welcome to the escalators wiki!
+Inhaltsverzeichnis:
+
+Konstanten
+
+Statische Variablen
+
+Funktionsübersicht
+
+
