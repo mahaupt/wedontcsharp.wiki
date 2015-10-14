@@ -1,0 +1,2 @@
+constSafeBorder ist eine Konstante die einen zusätzlichen Sicherheitsradius um Minen oder Banden angibt.
+Diese Konstante wird zum Beispiel in der Funktion isWalkable benutzt. Normalerweise wird sie zum Spaceballradius hinzuaddiert.
