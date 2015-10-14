@@ -1,1 +1,2 @@
-constCompetitionModeThreshold ist eine Konstante
+constCompetitionModeThreshold ist eine Konstante, die verantwortlich für die Schaltung in den Competitionmode ist.
+Sie gibt an, wie unterschiedlich die Ankunftszeit unseres Spaceballs und des Spaceballs des Gegners zur momentan angeflogenen Tankstelle sein darf, damit die Funktion [checkTankePath](checkTankePath) in den Competitionmode schaltet
