@@ -1,0 +1,1 @@
+constCompetitionModeThreshold ist eine Konstante
