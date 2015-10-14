@@ -1,0 +1,1 @@
+constNavSecurity ist eine Konstante, die für Kollisionsberechnungen wichtig ist. Wird ein Korridor auf Kollisionsobjekte mit [corridorColliding](corridorColliding) untersucht, wird diese Konstante oft als Kollisionsradius genommen.
