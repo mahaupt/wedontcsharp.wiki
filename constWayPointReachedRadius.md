@@ -1,0 +1,1 @@
+constWayPointReachedRadius ist eine Konstante, die angibt, wie weit der Spaceball an den **nächsten** [Wegpunkt](waypointList) heranfahren muss, damit dieser Wegpunkt als überfahren zählt und verschwindet (gelöscht wird)
